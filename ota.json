@@ -1,0 +1,30 @@
+{
+  "response": [
+    {
+      "maintainer": "",
+      "oem": "",
+      "device": "warm",
+      "filename": "Lunaris-AOSP-warm-Community-3.14-GMS-2026121312.zip",
+      "download": "https://sourceforge.net/projects/ghosuto/files/warm/Lunaris-AOSP-warm-Community-3.14-GMS-2026121312.zip/download",
+      "timestamp": 1797163635,
+      "md5": "b379cf5e21e26a9efb626f89911cc9ea",
+      "sha256": "34a03221396d136a79f4e6f2fb1f3a1799ecedebe554e10ce2bc73349a47c780",
+      "size": 2242153349,
+      "version": "3.14",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 36,
+      "buildtype": "",
+      "forum": "",
+      "gapps": "",
+      "firmware": "",
+      "modem": "",
+      "bootloader": "",
+      "recovery": "",
+      "paypal": "",
+      "telegram": "",
+      "dt": "",
+      "common-dt": "",
+      "kernel": ""
+    }
+  ]
+}
